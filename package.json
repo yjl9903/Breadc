@@ -23,7 +23,7 @@
     "bumpp": "latest",
     "cac": "^7.1.1",
     "commander": "^15.1.0",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "size-limit": "^14.3.0",
     "tsdown": "^0.23.7",
     "turbo": "^2.11.13",
